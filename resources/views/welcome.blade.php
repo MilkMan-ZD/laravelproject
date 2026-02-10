@@ -1523,12 +1523,12 @@
     <h1 class="text-red-100 italic text-3xl">Хелоу</h1>
     <a href="/second">Вторая страница</a>
     <div class="container mx-auto">
-        /* @for ($i = 0; $i < count($products); $i++){
+        @for ($i = 0; $i < count($products); $i++){
             <p class="border-b-2">
             {{$products[$i]}}
             </p>
             }
-            @endfor */
+            @endfor
 
             @foreach ( $products as $product )
             <p class="border-b-2">

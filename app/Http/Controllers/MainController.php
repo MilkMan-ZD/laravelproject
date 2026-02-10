@@ -13,7 +13,7 @@ class MainController extends Controller
     {
         $a = $this->a;
         $b = $this->b;
-        $products = ['banan, yabloko, chebyrek, maslo, pelmeni'];
+        $products = ['banan', 'yabloko', 'chebyrek', 'maslo', 'pelmeni'];
         return view('second', compact('a', 'b', 'products'));
     }
 }
